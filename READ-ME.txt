@@ -1,0 +1,45 @@
+CARBONPERKS — INTERACTIVE HTML DEMO
+
+Open index.html in a browser. No installation or build is required.
+The other four HTML files open directly in their named roles.
+Use index.html and "Choose preview role" for the complete connected demo.
+Separate tabs/files have separate sample data. Reloading resets the demo.
+All activity and rewards are fictional. This is not a secure live pilot service.
+
+RENDER SETUP
+1. Create a new GitHub repository named carbonperks-demo. Keep it separate
+   from Stocks Sprouts Daily. Upload these extracted files to its root.
+   Do not upload the ZIP itself. index.html must be visible at the top level.
+2. In Render choose New > Static Site. Connect that repository.
+3. Name: carbonperks-demo (or an available variation)
+   Branch: main
+   Root Directory: leave blank
+   Build Command: echo "Static HTML ready"
+   Publish Directory: .
+4. Deploy the Static Site. Use the free onrender.com address it provides.
+   No database, environment variables, paid domain or paid email is needed.
+5. Open the deployed link and choose each preview role. Check the About Us
+   page, log a sample journey, and try a sample reward.
+   This package uses hash navigation, so no SPA rewrite is required.
+
+ADDING YOUR PHOTO
+Save your chosen portrait as a JPEG named founder.jpg. Upload it to the
+same repository folder as index.html. The About Us page already looks for
+that filename. After Render redeploys, reload About Us. If the photo is not
+there, the VP placeholder stays visible. No code changes are necessary.
+Keep that same founder.jpg beside the HTML files when opening them offline.
+If you only have a PNG, save a JPEG copy using an image editor; do not just
+rename its extension. You can also send the photo in this chat for insertion.
+
+UPDATES
+Replace the matching HTML files in GitHub and commit. Render deploys the
+new commit when automatic deploys are enabled. If disabled, select Manual
+Deploy > Deploy latest commit. Keep the same repository and Render site.
+
+Scope: this is a presentation demo. It does not collect payments, issue real
+vouchers or create certified carbon credits. The role chooser is for demos;
+real users must not use it as an access-control system. Photo evidence in
+the preview stays in the current browser tab and clears on reload.
+
+Official Render instructions: https://render.com/docs/static-sites
+Free service information: https://render.com/docs/free
